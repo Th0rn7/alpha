@@ -6,21 +6,22 @@ Patched builds for AlphaPool. **NVIDIA GPU, Linux only.**
 
 | Version | SHA256 |
 |---------|--------|
+| [beta-175](https://github.com/Th0rn7/alpha/releases/tag/beta-175) | `03cdcdb6f292b9b2dc14314cfabba54c11fe38006d6fc33beb3c1465adfdbbb8` |
 | [beta-174](https://github.com/Th0rn7/alpha/releases/tag/beta-174) | `9a50b1168ecf6465701e1c52ed7028cdf74fa867ec9e3080e5363cea299ee9fd` |
 | [beta-173](https://github.com/Th0rn7/alpha/releases/tag/beta-173) | `e8fa8dd137a6f05caf646059fe9dc833e7be01743a7c363516af6a1738e4734f` |
 
 ## Download (latest)
 
 ```bash
-curl -fL -o alpha-miner-beta-174 \
-  https://github.com/Th0rn7/alpha/releases/download/beta-174/alpha-miner-beta-174
-chmod +x alpha-miner-beta-174
+curl -fL -o alpha-miner-beta-175 \
+  https://github.com/Th0rn7/alpha/releases/download/beta-175/alpha-miner-beta-175
+chmod +x alpha-miner-beta-175
 ```
 
 ## Run (AlphaPool)
 
 ```bash
-./alpha-miner-beta-174 \
+./alpha-miner-beta-175 \
   --pool stratum+tcp://eu1.alphapool.tech:5566 \
   --address prl1pYOUR_ADDRESS \
   --worker rig01
